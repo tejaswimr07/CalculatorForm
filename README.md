@@ -6,8 +6,8 @@ Features:=
 - Addition, subtraction, multiplication and division
 - Decimal point support
 - Percentage (%) button
-- Backspace button to delete the last digit
-- Clear (C) button to reset the calculator
+- Backspace(⌫) button to delete the last digit
+- Clear (Ac) button to reset the calculator
 - Equals (=) button that shows the full expression and the result
 - Continue calculating with the previous result
 - Chained operations (for example, 5 + 3 + 2)
