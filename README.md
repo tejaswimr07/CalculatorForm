@@ -25,17 +25,35 @@ A calculator application built using **C# and .NET (Windows Forms)** in Visual S
 - Exception handling (`try/catch`)
 - `decimal.TryParse()` for safe input conversion
 
+## Requirements
+
+- Windows (Windows Forms runs only on Windows)
+- Visual Studio with the ".NET desktop development" workload
+- .NET 10 SDK
+
 ## How to Run
 
-1. Open the project in Visual Studio.
-2. Press **F5** to run the application.
+1. Clone the repository:
+
+```
+git clone https://github.com/tejaswimr07/CalculatorForm.git
+```
+
+2. Open `CalculatorForm.slnx` in Visual Studio.
+3. Press **F5** to run the application.
 
 ## Screenshots
 
 ### Calculator Interface
 
-![Calculator Interface](Calculator.png)
+![Calculator Interface](Screenshots/Calculator.png)
 
 ### Calculation Example
 
-![Calculation Example](Calculation.png)
+![Calculation Example](Screenshots/Calculation.png)
+
+## Future Improvements
+
+- Keyboard support
+- Calculation history
+- Memory buttons (M+, M-)
